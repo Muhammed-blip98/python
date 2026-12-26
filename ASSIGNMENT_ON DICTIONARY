@@ -1,0 +1,55 @@
+#Provide solution to the following questions:
+# 1. Consider the following dictionary: -->
+students = {
+    "John": 75,
+    "Mary": 92,
+    "Peter": 85,
+    "David": 68,
+    "Sarah": 95
+}
+Write a function called highest_score() that identifies and returns the name of the student with the highest score.
+
+2.Write a function that accepts a list of numbers and returns a dictionary containing:
+- Largest number.
+- Smallest number.
+- Sum of all numbers.
+- Average of the numbers.
+
+students = {
+    "John": 75,
+    "Mary": 92,
+    "Peter": 85,
+    "David": 68,
+    "Sarah": 95
+}
+
+def highest_score():
+    return max(students, key=students.get)
+
+print(highest_score())
+
+numbers = {
+    "a": 10,
+    "b": 20,
+    "c": 30,
+    "d": 40,
+    "e": 50
+}
+
+def number_stats(numbers):
+    largest = max(numbers.values())
+    smallest = min(numbers.values())
+    total = sum(numbers.values())
+    average = total / len(numbers)
+
+    return {
+        "Largest": largest,
+        "Smallest": smallest,
+        "Sum": total,
+        "Average": average
+    }
+
+print(number_stats(numbers))
+
+
+
